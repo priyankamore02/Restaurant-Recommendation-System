@@ -50,10 +50,24 @@ The system evaluates recommendation lists at K=5 and K=10 using one and two held
 
 ## Key Results
 
-- Analyzed 676 restaurants across 257 restaurant features.
-- Implemented and evaluated five recommendation algorithms.
-- Compared recommendation performance at K=5 and K=10.
-- Generated experimental results, comparison tables, and performance visualizations.
+- Analyzed 676 restaurants and 257 restaurant features.
+- Evaluated five recommendation algorithms across 47,391 valid sessions using a single-item holdout and 28,892 valid sessions using a two-item holdout.
+- Achieved 100% catalog coverage using Weighted Cosine Similarity for Top-10 recommendations.
+- Improved catalog coverage from 2.51% with the popularity baseline to 100% with Weighted Cosine Similarity.
+- Achieved a Recall@10 of 31.69% and a Hit Rate@10 of up to 46.20%.
+- Weighted Cosine Similarity achieved the highest F1 score across all four experimental configurations.
+
+  ### Performance Comparison
+
+| Algorithm | Catalog Coverage (Top-10) |
+|---|---:|
+| Weighted Cosine Similarity | 100% |
+| Weighted Jaccard Similarity | 99.85% |
+| Cosine Similarity | 99.70% |
+| Jaccard Similarity | 99.85% |
+| Popularity Baseline | 2.51% |
+
+The comparison is based on 47,391 valid sessions with a single-item holdout. Catalog coverage represents the percentage of restaurants recommended across all evaluated sessions, not prediction accuracy.
 
 ## Dataset
 
