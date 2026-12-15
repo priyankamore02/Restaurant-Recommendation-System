@@ -80,6 +80,7 @@ This project uses the Entree Chicago Recommendation Data from the UCI Machine Le
 
 The original dataset is not included in this repository due to privacy considerations associated with session logs. It can be downloaded directly from the official source.
 
+
 ## How to Run the Project
 
 1. Download or clone this repository.
@@ -89,6 +90,8 @@ The original dataset is not included in this repository due to privacy considera
 5. Install the required Python libraries: NumPy, pandas, and Matplotlib.
 6. Open the notebook using Jupyter Notebook or Google Colab.
 7. Run all cells sequentially to generate recommendations, evaluation results, and visualizations.
+
+Alternatively, specify the dataset folder path using the `DATA_DIR_MANUAL` variable in the notebook.
 
 ## Project Files
 
